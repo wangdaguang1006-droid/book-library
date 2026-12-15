@@ -1,0 +1,13 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #f4f6f8; color: #243247; }
+header { background: #243247; color: white; padding: 20px max(24px, calc((100% - 960px)/2)); display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+nav { display: flex; gap: 20px; flex-wrap: wrap; }
+header a { color: white; }
+main { max-width: 1000px; margin: 32px auto; padding: 0 24px; }
+a { color: #215ca5; }
+.genres { margin-bottom: 24px; }
+.books { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 18px; }
+.book-card { background: white; border: 1px solid #dce2e8; border-radius: 8px; padding: 20px; }
+.book-card h2 { font-size: 20px; margin-top: 0; }
+.available { color: #237344; }
+.loan { color: #a34b18; }
